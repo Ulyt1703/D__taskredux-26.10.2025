@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/D__taskredux-26.10.2025/static/css/main.f855e6bc.css",
+    "main.js": "/D__taskredux-26.10.2025/static/js/main.582a296e.js",
+    "index.html": "/D__taskredux-26.10.2025/index.html",
+    "main.f855e6bc.css.map": "/D__taskredux-26.10.2025/static/css/main.f855e6bc.css.map",
+    "main.582a296e.js.map": "/D__taskredux-26.10.2025/static/js/main.582a296e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.582a296e.js"
+  ]
+}
